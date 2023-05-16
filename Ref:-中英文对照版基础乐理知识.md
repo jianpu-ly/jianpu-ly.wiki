@@ -2,7 +2,7 @@
 
 ## 中英文对照版基础乐理知识
 
-Archived from http://k.sina.com.cn/article_1250060497_4a8268d1001002d88.html
+_Archived from http://k.sina.com.cn/article_1250060497_4a8268d1001002d88.html_
 
 ![中英文对照版基础乐理知识](http://k.sinaimg.cn/n/sinacn/w500h375/20171204/9ef1-fypikwt7657959.jpg/w700d1q75cms.jpg?by=cms_fixed_width)
 
