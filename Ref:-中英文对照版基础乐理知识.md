@@ -193,3 +193,173 @@ _Archived from http://k.sina.com.cn/article_1250060497_4a8268d1001002d88.html_
 **44：复对位（compound counterpoint）**
 
 凡对位音乐的各声部可以高低易位者，统称为复对位。复对位按声
+
+
+## Different Types of Notes in Music Notation  
+
+Music notation uses various note shapes to represent different durations, allowing composers to capture melody and rhythm precisely. Here are the most common types of notes:
+
+Basic Notes:
+
+* Whole Note (Semibreve): Oval-shaped, lasts 4 beats (like holding a note for four counts).
+* Half Note (Minim): Round head with a stem, lasts 2 beats.
+* Quarter Note (Crotchet): Round head with a stem and a single flag, lasts 1 beat.
+* Eighth Note (Quaver): Round head with a stem and two flags, lasts half a beat.
+* Sixteenth Note (Semiquaver): Round head with a stem and three flags, lasts a quarter of a beat.
+
+Less Common Notes:
+
+* Double Whole Note (Breve): Rarely used, looks like two whole notes joined, lasts 8 beats.
+* Dotted Notes: A dot after a note increases its duration by half. (e.g., a dotted quarter note lasts 3 beats).
+
+Rest Symbols:
+
+These indicate silence for specific durations, mirroring their note counterparts. (e.g., a whole rest signifies silence for 4 beats).
+
+Additional Characteristics:
+
+* Beams: Groups of eighth, sixteenth, or even smaller notes can be connected by beams to visually represent their rhythmic grouping.
+* Ledger Lines: When notes extend beyond the staff's five lines, ledger lines are used to indicate their pitch.
+
+Remember:
+
+* The actual duration of a beat depends on the time signature indicated at the beginning of the piece.
+* These are just the most common note types, and specialized notations exist for specific instruments or musical styles.
+
+## 音乐符号的不同类型
+
+音乐符号使用不同的音符形状来表示不同的时长，使作曲家能够精确地捕捉旋律和节奏。以下是常见类型的音符：
+
+基本音符：
+
+* 全音符 (全音符)： 椭圆形，持续 4 拍 (就像持续数四下)。
+* 二分音符 (二分音符)： 圆头带一根茎，持续 2 拍。
+* 四分音符 (八分音符)： 圆头带一根茎和一个旗帜，持续 1 拍。
+* 八分音符 (十六分音符)： 圆头带一根茎和两个旗帜，持续半拍。
+* 十六分音符 (三十二分音符)： 圆头带一根茎和三个旗帜，持续四分之一拍。
+
+不常用的音符：
+
+* 大全音符 (全音符)： 很少使用，看起来像两个全音符连接在一起，持续 8 拍。
+* 带点的音符: 音符后的点将其时长增加一半。(例如，一个带点的四分音符持续 3 拍)。
+
+休止符符号：
+
+这些符号表示特定时长的沉默，与它们对应的音符时值相对应。(例如，一个全休止符表示沉默 4 拍)。
+
+附加特性：
+
+* 连音线： 八分音符、十六分音符或更小的音符组可以用连音线连接起来，以直观地表示它们的节奏分组。
+* 加线： 当音符超出五线谱范围时，使用加线来表示它们的音高。
+
+## Music notations for pitches
+
+When it comes to representing pitches in music notation, there are two main systems:
+
+1\. Staff and Clefs:
+
+* Staff: Imagine a ladder with five horizontal lines and four spaces between them. Each line and space represents a specific pitch.
+* Clefs: These symbols placed at the beginning of the staff define the pitch of a specific line. Common clefs include:
+  * Treble Clef: The G clef, often resembling a stylized letter "G," indicates the second line from the bottom is G4 (middle C on a piano).
+  * Bass Clef: The F clef, resembling an upside-down letter "F," indicates the fourth line from the bottom is F4\.
+* Note placement: Notes are drawn on the lines and spaces to indicate their pitch relative to the clef. Moving up the staff represents higher pitches, and moving down represents lower pitches.
+
+2\. Note Names and Accidentals:
+
+* Note names: Seven letter names (A, B, C, D, E, F, G) represent the natural notes (white keys on a piano).
+* Accidentals: These symbols placed before a note name alter its pitch:
+  * Sharp (\#): Raises the pitch by one half-step (black key).
+  * Flat (♭): Lowers the pitch by one half-step.
+  * Natural (♮): Cancels a previous sharp or flat for that note.
+
+Combining these systems:
+
+* By knowing the clef and the placement of a note on the staff, you can identify its basic pitch (e.g., middle C on a treble clef staff is on the first line).
+* Any accidentals present further adjust the pitch (e.g., a D\# on the treble clef staff would be one half-step higher than D and drawn on the line above middle C).
+
+Additional complexities:
+
+* Ledger lines are used above and below the staff to represent pitches outside its five-line range.
+* Octave numbers can be added after note names to specify the pitch range (e.g., C4 = middle C, C5 = an octave higher).
+
+## 音乐符号如何表示音高 
+
+音乐符号用两种主要系统来表示音高：
+
+1\. 五线谱和谱号：
+
+* 五线谱: 想象一个带有五条水平线和四格间距的梯子。每条线和空格都代表特定的音高。
+* 谱号: 这些符号放置在五线谱开头，定义特定线的音高。常用谱号包括：
+  * 高音谱号: 也称为 G 谱号，通常类似于风格化的字母"G"，表示下倒数第二条线是 G4 (钢琴上的中音 C)。
+  * 低音谱号: 也称为 F 谱号，类似于倒置的字母"F"，表示下倒数第四条线是 F4。
+* 音符位置: 音符画在五线谱的线和空格上，以表明它们相对于谱号的音高。向上移动代表音高升高，向下移动代表音高降低。
+
+2\. 音符名称和临时升降号：
+
+* 音符名称: 七个字母名称 (A、B、C、D、E、F、G) 代表自然音 (钢琴上的白键)。
+* 临时升降号: 这些符号放置在音符名称之前，会改变其音高：
+  * 升号 (\#): 将音高升高半音 (黑键)。
+  * 降号 (♭): 将音高降低半音。
+  * 还原号 (♮): 取消前面升号或降号对该音符的影响。
+
+结合这些系统：
+
+* 通过了解谱号和音符在五线谱上的位置，您可以确定其基本音高 (例如，高音谱号五线谱上的中央 C 在第一条线上)。
+* 任何存在的临时升降号会进一步调整音高 (例如，高音谱号五线谱上的 D\# 比 D 高半音，画在中央 C 上方的线上)。
+
+其他复杂性：
+
+* 加线用于表示超出五线谱范围的音高，分别加在五线谱的上方和下方。
+* 音符名称后可以添加八度数字来指定音高范围 (例如，C4 = 中央 C，C5 = 高一个八度)。  
+
+## Piano and Music Theory
+
+The black and white keys on a piano are more than just tools for playing music; they embody a fascinating world of music theory. Let's embark on a journey to explore them!
+
+Understanding the Keys:
+
+* White Keys: These represent the seven natural notes -- C, D, E, F, G, A, B -- from the equal-tempered system. Adjacent white keys differ by one whole step.
+* Black Keys: Situated between white keys, they represent notes raised or lowered by half a step, our so-called "sharps" and "flats." For example, the black key next to C can be either C\# or Db.
+
+Scales and Chromaticism:
+
+* Scales: An ordered arrangement of notes, like the major and minor scales. White keys can play the C major scale, with intervals of whole and half steps between notes.
+* Chromatic Scale: Consists of all twelve half steps, including all sharps and flats. Black keys enable the piano to play this complete scale, covering all possible pitches.
+
+Chords and Tonality:
+
+* Chords: Combinations of multiple notes played simultaneously, creating various musical colors and emotions.
+* Tonality: The central pitch of a musical piece, defined by its key, scale, and chords. Black keys allow us to explore different tonalities by playing their respective chords.
+
+Key Music Theory Concepts:
+
+* Equal Temperament: Divides the octave into twelve equal half steps, allowing every note on the piano to be played.
+* Interval: The distance between two notes, measured in whole and half steps.
+* Modulation: Changing the tonality within a piece of music.
+
+  
+## 钢琴与音乐理论
+
+钢琴上的黑白键不仅仅是演奏的工具，它们还蕴含着丰富的音乐理论知识。让我们一起探索吧！
+
+黑白键的本质:
+
+* 白键: 代表了七个音名：C、D、E、F、G、A、B，对应着十二平均律中的自然音。在键盘上相邻的白键之间相差一个全音。
+* 黑键: 位于白键之间，代表了升高或降低半音的音，也就是我们所说的"升号"和"降号"。例如，C 旁边的黑键可以是升C（C\#）或降D（Db）。
+
+音阶与半音阶:
+
+* 音阶: 由音名按照特定顺序排列而成，最常见的是"大调音阶"和"小调音阶"。钢琴上的白键可以用来演奏C大调音阶，每个音之间相差一个全音或半音。
+* 半音阶: 由十二个半音音阶组成，包含所有升号和降号。黑键的存在使钢琴能够演奏完整的半音阶，涵盖所有可能的音高。
+
+和弦与调性:
+
+* 和弦: 由多个音同时演奏而成，不同的和弦组合会产生不同的音乐色彩和情绪。
+* 调性: 音乐作品中音高的中心，由主音、音阶和和弦构成。钢琴上的黑键允许我们在不同的调性之间转换，演奏各调性的和弦。
+
+音乐理论中的重要概念:
+
+* 十二平均律: 将八度音程平均分为十二个相等的半音，使钢琴上每个音都能演奏。
+* 音程: 两个音之间的音高距离，可以用全音和半音来表示。
+* 转调: 在一段音乐中改变调性。
+
