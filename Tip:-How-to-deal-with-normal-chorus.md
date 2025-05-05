@@ -7,7 +7,7 @@ Normally the chorus comes at the end, so to represent that in [jianpu-ly](https:
     L: this is the third dem- o verse
 
 Check an example (of 友谊地久天长) at:  
-https://github.com/jianpu-ly/jianpu-st/blob/master/yydjtz.png
+https://github.com/jianpu-ly/jianpu-st/blob/master/CHS/yydjtz.png
 
 ------
 
